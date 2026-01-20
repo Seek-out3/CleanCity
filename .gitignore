@@ -1,0 +1,43 @@
+# Visual Studio / .NET Core
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Core
+wwwroot/lib/
+wwwroot/css/
+wwwroot/js/
+wwwroot/dist/
+node_modules/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# EF Core Migrations (optional: include if you want to exclude migrations from repo)
+# Migrations/
+
+# Rider IDE files (if using JetBrains Rider)
+.idea/
+
+# Logs
+*.log
+
+# Publish output
+publish/
+out/
+
+# User-specific files
+*.rsuser
+*.DotSettings.user
+
+# Resharper files
+_ReSharper*/
+
+# Others
+*.vsconfig
