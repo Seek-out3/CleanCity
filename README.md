@@ -1,4 +1,4 @@
-## Waste Management System: CleanCity App
+## User awareness System: CleanCity App
 
 
 ## Code First Approach
